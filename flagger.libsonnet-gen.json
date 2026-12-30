@@ -1,0 +1,10 @@
+{
+  "description": "flagger jsonnet library",
+  "groups": "flagger.app",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/fluxcd/flagger",
+    "crdPath": "charts/flagger/crds",
+    "versionLimit": 4
+  }
+}
